@@ -1,0 +1,137 @@
+{
+  "kpis": {
+    "total_appointments": 15000.0,
+    "attended_count": 11338.0,
+    "no_show_count": 3662.0,
+    "no_show_rate_pct": 24.41,
+    "show_up_rate_pct": 75.59,
+    "avg_lead_days": 15.0,
+    "sms_coverage_pct": 66.55
+  },
+  "sms_summary": [
+    {
+      "reminder_group": "No SMS",
+      "appointments": 5018,
+      "no_show_rate_pct": 37.09,
+      "abs_reduction_pp": 0.0
+    },
+    {
+      "reminder_group": "SMS Sent",
+      "appointments": 9982,
+      "no_show_rate_pct": 18.04,
+      "abs_reduction_pp": 19.05
+    }
+  ],
+  "departments": [
+    {
+      "department_name": "Dermatology Clinic",
+      "total_appointments": 2335,
+      "no_shows": 625,
+      "no_show_rate_pct": 26.77,
+      "avg_lead_days": 15.0,
+      "risk_rank": 1
+    },
+    {
+      "department_name": "Physical Therapy",
+      "total_appointments": 2331,
+      "no_shows": 616,
+      "no_show_rate_pct": 26.43,
+      "avg_lead_days": 14.8,
+      "risk_rank": 2
+    },
+    {
+      "department_name": "Orthopedics Clinic",
+      "total_appointments": 2452,
+      "no_shows": 603,
+      "no_show_rate_pct": 24.59,
+      "avg_lead_days": 15.2,
+      "risk_rank": 3
+    },
+    {
+      "department_name": "General Outpatient",
+      "total_appointments": 3613,
+      "no_shows": 864,
+      "no_show_rate_pct": 23.91,
+      "avg_lead_days": 15.2,
+      "risk_rank": 4
+    },
+    {
+      "department_name": "ENT Clinic",
+      "total_appointments": 2144,
+      "no_shows": 510,
+      "no_show_rate_pct": 23.79,
+      "avg_lead_days": 14.6,
+      "risk_rank": 5
+    },
+    {
+      "department_name": "Cardiology Clinic",
+      "total_appointments": 2125,
+      "no_shows": 444,
+      "no_show_rate_pct": 20.89,
+      "avg_lead_days": 14.8,
+      "risk_rank": 6
+    }
+  ],
+  "lead_time": [
+    {
+      "lead_bucket": "0-2 days",
+      "appointments": 614,
+      "no_shows": 119,
+      "no_show_rate_pct": 19.38
+    },
+    {
+      "lead_bucket": "3-7 days",
+      "appointments": 3259,
+      "no_shows": 566,
+      "no_show_rate_pct": 17.37
+    },
+    {
+      "lead_bucket": "8-14 days",
+      "appointments": 4745,
+      "no_shows": 998,
+      "no_show_rate_pct": 21.03
+    },
+    {
+      "lead_bucket": "15-30 days",
+      "appointments": 5112,
+      "no_shows": 1458,
+      "no_show_rate_pct": 28.52
+    },
+    {
+      "lead_bucket": "31+ days",
+      "appointments": 1270,
+      "no_shows": 521,
+      "no_show_rate_pct": 41.02
+    }
+  ],
+  "age_groups": [
+    {
+      "age_group_bucket": "18-30",
+      "appointments": 3666,
+      "sms_coverage_pct": 65.25,
+      "no_show_rate_pct": 30.58
+    },
+    {
+      "age_group_bucket": "31-45",
+      "appointments": 4139,
+      "sms_coverage_pct": 67.17,
+      "no_show_rate_pct": 23.31
+    },
+    {
+      "age_group_bucket": "46-60",
+      "appointments": 3878,
+      "sms_coverage_pct": 66.84,
+      "no_show_rate_pct": 23.62
+    },
+    {
+      "age_group_bucket": "61+",
+      "appointments": 3317,
+      "sms_coverage_pct": 66.87,
+      "no_show_rate_pct": 19.9
+    }
+  ],
+  "peak_slot_utilization_pct": 89.5,
+  "active_clinic_days": 158,
+  "peak_bookings": 9899,
+  "repeat_noshow_patients_2plus": 865
+}

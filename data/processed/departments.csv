@@ -1,0 +1,7 @@
+department_id,department_name,daily_slot_capacity
+DEPT-01,General Outpatient,31
+DEPT-02,Orthopedics Clinic,21
+DEPT-03,Cardiology Clinic,18
+DEPT-04,Dermatology Clinic,21
+DEPT-05,ENT Clinic,20
+DEPT-06,Physical Therapy,20

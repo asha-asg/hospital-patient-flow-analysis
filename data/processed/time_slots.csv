@@ -1,0 +1,11 @@
+slot_id,slot_hour,slot_label,day_block,is_peak_slot,max_bookings_per_day
+SLOT-01,8,08:00,Morning,0,10
+SLOT-02,9,09:00,Morning,1,14
+SLOT-03,10,10:00,Morning,1,14
+SLOT-04,11,11:00,Morning,1,14
+SLOT-05,12,12:00,Midday,0,10
+SLOT-06,13,13:00,Midday,0,10
+SLOT-07,14,14:00,Afternoon,1,14
+SLOT-08,15,15:00,Afternoon,1,14
+SLOT-09,16,16:00,Afternoon,0,10
+SLOT-10,17,17:00,Afternoon,0,10
